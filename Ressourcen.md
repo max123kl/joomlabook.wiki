@@ -5,8 +5,8 @@ Die Texte werden mit Asciidoctor Markup Syntax erstellt.
 * [Vergleich zu Markdown](https://docs.asciidoctor.org/asciidoc/latest/asciidoc-vs-markdown/#comparison-by-example)
 
 **Wichtig:** Die Zeilenumbrüche in den alten Texten waren "willkürlich" und durch die Übernahme aus dem Buch bedingt. Für die weitere Bearbeitung und der für später angestrebten Übersetzung sind sie aber hinderlich.
-**Deshalb sollte pro Zeile jetzt nur ein vollständiger Satz geschrieben werden.**</br>
-Gewünschter, manueller Zeilenumbruch ist mit `</br>` zu setzen.
+**Deshalb sollte pro Zeile jetzt nur ein vollständiger Satz geschrieben werden.** <br>
+Gewünschter, manueller Zeilenumbruch ist mit `<br>` zu setzen.
 
 ### Automatisiert Inhaltsverzeichnis (ToC) und Stichwortverzeichnis (Index) erstellen
 Standardmäßig wird das Inhaltsverzeichnis automatisch aus den h1 und h2 Überschriften generiert, kann aber auch anders konfiguriert werden. Siehe auch: https://docs.asciidoctor.org/asciidoc/latest/toc/
