@@ -18,14 +18,23 @@ Eine Leerzeile definiert das Absatzende.
 **Standardmäßig** wird das Inhaltsverzeichnis automatisch aus den **h1** und **h2** Überschriften generiert, kann aber auch anders konfiguriert werden. <br>
 Siehe auch: https://docs.asciidoctor.org/asciidoc/latest/toc/
 
-**Einträge für das Stichwortverzeichnis müssen manuell gesetzt werden.** Es ist möglich mehrstufige Stichworte anzulegen. <br>
+**Einträge für das Stichwortverzeichnis müssen manuell gesetzt werden.** Es ist möglich, mehrstufige Stichworte anzulegen. <br>
 Ein **primärer Eintrag** wird am Anfang eines Absatzes in einer separaten Zeile wie folgt erstellt: `((Stichwort))`. <br>
 Soll **ein Stichwort der Ebene 2 oder 3** erstellt werden, so geschieht das mit `(((Stichwort, 2. Ebene, 3. Ebene)))`. <br>
 Diese Variante kann, wie vor, sowohl am Anfang des Absatzes als auch *Inline* innerhalb einer Zeile platziert werden. <br>
 Für Alternativen siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/user-index/#index-terms
 
-
 ### Anker und Querverweise
+Asciidoc erstellt standardmäßig automatisch Anker aus den Überschriften (`= `, `== `, `=== ` usw.) indem es eine ID für diese Sektion vergibt.
+Die Überschrift `=== Anker und Querverweise` wird zur ID `_anker_und_querverweise`. <br>
+Näheres siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/auto-ids/
+
+
+
+Es gilt zu unterscheiden, ob Anker und Querverweis innerhalb des gleichen Artikels oder zu einem weiteren Artikel verlinken sollen.
+
+
+### Marginalien
 
 
 # Screenshots und Grafiken
