@@ -34,6 +34,12 @@ Näheres siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/auto-
 Es gilt zu unterscheiden, ob Anker und Querverweis innerhalb des gleichen Artikels oder zu einem weiteren Artikel verlinken sollen.
 
 
+### Codebeispiele
+
+
+### Textboxen
+
+
 ### Marginalien
 
 
