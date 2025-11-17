@@ -15,7 +15,7 @@ Für Alternativen siehe auch: https://docs.asciidoctor.org/asciidoc/latest/block
 Eine Leerzeile definiert das Absatzende.
 
 ### Automatisiertes Inhaltsverzeichnis (ToC) und Stichwortverzeichnis (Index) erstellen
-Standardmäßig wird das Inhaltsverzeichnis automatisch aus den **h1** und **h2** Überschriften generiert, kann aber auch anders konfiguriert werden. <br>
+**Standardmäßig** wird das Inhaltsverzeichnis automatisch aus den **h1** und **h2** Überschriften generiert, kann aber auch anders konfiguriert werden. <br>
 Siehe auch: https://docs.asciidoctor.org/asciidoc/latest/toc/
 
 **Einträge für das Stichwortverzeichnis müssen manuell gesetzt werden.** Es ist möglich mehrstufige Stichworte anzulegen. <br>
