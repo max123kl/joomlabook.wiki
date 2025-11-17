@@ -10,7 +10,7 @@ Die Zeilenumbrüche in den alten Texten waren "willkürlich" und durch die Über
 **Deshalb sollte pro Zeile jetzt nur ein vollständiger Satz geschrieben werden.** 
 
 Gewünschter, manueller Zeilenumbruch ist mit ` + ` zu setzen. <br>
-Siehe auch: https://docs.asciidoctor.org/asciidoc/latest/blocks/hard-line-breaks/
+Für Alternativen siehe auch: https://docs.asciidoctor.org/asciidoc/latest/blocks/hard-line-breaks/
 
 Eine Leerzeile definiert das Absatzende.
 
@@ -18,6 +18,11 @@ Eine Leerzeile definiert das Absatzende.
 Standardmäßig wird das Inhaltsverzeichnis automatisch aus den **h1** und **h2** Überschriften generiert, kann aber auch anders konfiguriert werden. <br>
 Siehe auch: https://docs.asciidoctor.org/asciidoc/latest/toc/
 
+**Einträge für das Stichwortverzeichnis müssen manuell gesetzt werden.** Es ist möglich mehrstufige Stichworte anzulegen. <br>
+Ein **primärer Eintrag** wird am Anfang eines Absatzes in einer separaten Zeile wie folgt erstellt: `((Stichwort))`. <br>
+Soll **ein Stichwort der Ebene 2 oder 3** erstellt werden, so geschieht das mit `(((Stichwort, 2. Ebene, 3. Ebene)))`. <br>
+Diese Variante kann, wie vor, sowohl am Anfang des Absatzes als auch *Inline* innerhalb einer Zeile platziert werden. <br>
+Für Alternativen siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/user-index/#index-terms
 
 
 ### Anker und Querverweise
