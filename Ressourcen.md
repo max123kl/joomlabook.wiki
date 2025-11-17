@@ -1,6 +1,6 @@
 # Dokumente erstellen
 ## Markup-Syntax
-Die Texte werden mit Asciidoctor Markup Syntax erstellt. 
+Die Texte werden mit **Asciidoctor Markup Syntax** erstellt. 
 * [Kurzübersicht zur AsciiDoc-Syntax](https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/)
 * [Vergleich zu Markdown](https://docs.asciidoctor.org/asciidoc/latest/asciidoc-vs-markdown/#comparison-by-example)
 * [Dokumentation](https://docs.asciidoctor.org/asciidoc/latest/)
