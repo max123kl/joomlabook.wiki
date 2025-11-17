@@ -40,7 +40,7 @@ Es gilt zu unterscheiden, ob Anker und Querverweis innerhalb des gleichen Artike
 ### Textboxen
 
 
-### Marginalien
+### Kleine Bemerkungen am Rand (Marginalien)
 
 
 # Screenshots und Grafiken
