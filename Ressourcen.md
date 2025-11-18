@@ -31,7 +31,7 @@ Näheres siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/auto-
 
 Es gilt zu unterscheiden, ob Anker und Querverweis **innerhalb des gleichen Artikels** oder zu einem **weiteren Artikel** verlinken sollen.
 
-#### Verweis innerhalb des gleicgen Artikels
+#### Verweis innerhalb des selben Artikels
 Im ersten Fall wollen wir zu dem Abschnitt "Anker und Querverweise" springen.
 Dazu erstellen wir im Text einen Querverweis nach folgendem Schema: <br>
 `... beliebiger Text, siehe <<_anker_und_querverweise>> noch mehr Text` beim Rendern wird dies umgewandelt zu:<br>
@@ -45,7 +45,10 @@ So ein Anker wird mit `[[neuer_anker]]` definiert.
 Am Ausgangspunkt für den Querverweis im Text muss entsprechend eingefügt werden: `<<neuer_anker>>` oder mit eigenem Alternativtext: `<<neuer_anker,Flußpiraten>>`
 
 #### Verweis/Link zu einem zweiten Artikel
-Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im gleichen Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokument, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis:
+Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im gleichen Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokumentaber im gleichen Ordner, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis: `xref:dokument-b.adoc#_modulpositionen[Angezeigter Text]`. 
+**Zu beachten ist**, dass hier der „Alternativ-Text“ zwingend erforderlich ist.
+
+
 
 
 
