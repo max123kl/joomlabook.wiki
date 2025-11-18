@@ -45,8 +45,13 @@ So ein Anker wird mit `[[neuer_anker]]` definiert.
 Am Ausgangspunkt für den Querverweis im Text muss entsprechend eingefügt werden: `<<neuer_anker>>` oder mit eigenem Alternativtext: `<<neuer_anker,Flußpiraten>>`
 
 #### Verweis/Link zu einem zweiten Artikel
-Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im gleichen Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokumentaber im gleichen Ordner, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis: `xref:dokument-b.adoc#_modulpositionen[Angezeigter Text]`. 
-**Zu beachten ist**, dass hier der „Alternativ-Text“ zwingend erforderlich ist.
+Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im selben Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokumentaber im selben Ordner, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis: `xref:dokument-b.adoc#_modulpositionen[Angezeigter Text]`. 
+**Zu beachten ist**, dass hier der Eintrag „Angezeigter Text“ **zwingend erforderlich** ist.
+
+Ist der Zielartikel nicht im selben Ordner, aber im selben Dateisystem, so muss, im Vergleich zum vorherigen Beispiel, nur die Pfadangabe ergänzt werden. Wobei die Pfadangabe immer relativ zum Anker in der Ausgangsdatei anzugeben ist: <br>
+`xref:/pfad/zur/datei/dokument-b.adoc#_modulpositionen[Angezeigter Text]`
+Angenommen, die Datei *dokument-a.adoc* liegt im Verzeichnis *Ordner-1*, das innerhalb des übergeordneten Verzeichnises *Home* liegt und die Datei *dokument-b.adoc* liegt im Verzeichnis *Ordner-2*, das ebenfalls innerhalb des übergeordneten Verzeichnises *Home* liegt, so lautet bei diesem Beispiel der Querverweis: `xref:../Ordner-2/dokument-b.adoc#_modulpositionen[Angezeigter Text]` <br>
+**Hinweis:** Die Angabe von `../` bezeichnet den Rücksprung auf das übergeordnete Verzeichnis.
 
 
 
