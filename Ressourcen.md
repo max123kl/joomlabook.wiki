@@ -25,16 +25,30 @@ Diese Variante kann, wie vor, sowohl am Anfang des Absatzes als auch *Inline* in
 Für Alternativen siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/user-index/#index-terms
 
 ### Anker und Querverweise
-Asciidoc erstellt standardmäßig automatisch Anker aus den Überschriften (`= `, `== `, `=== ` usw.) indem es eine ID für diese Sektion vergibt.
-Die Überschrift `=== Anker und Querverweise` wird zur ID `_anker_und_querverweise`. <br>
+Asciidoc erstellt standardmäßig automatisch Anker aus den Überschriften (`= `, `== `, `=== `, bis `====== `) indem es eine ID für diesen Abschnitt vergibt.
+Die Überschrift `=== Anker und Querverweise` wird zur ID `_anker_und_querverweise` und dem Anker `[[_anker_und_querverweise]]`. <br>
 Näheres siehe auch: https://docs.asciidoctor.org/asciidoc/latest/sections/auto-ids/
 
+Es gilt zu unterscheiden, ob Anker und Querverweis **innerhalb des gleichen Artikels** oder zu einem **weiteren Artikel** verlinken sollen.
+
+Im ersten Fall wollen wir zu dem Abschnitt "Anker und Querverweise" springen.
+Dazu erstellen wir im Text einen Querverweis nach folgendem Schema: <br>
+`... beliebiger Text, siehe <<_anker_und_querverweise>> noch mehr Text` beim Rendern wird dies umgewandelt zu:<br>
+`... beliebiger Text, siehe Anker und Querverweise noch mehr Text` <br>
+Wir können den Referenztext des Ziels auch überschreiben und einen eigenen Text verwenden: <br>
+Aus `... siehe auch <<_anker_und_querverweise,Holla, die Waldfee>>` wird `... siehe auch Holla, die Waldfee`. :grin: 
+
+Neben den automatisch erstellten Ankern können wir eigene Anker an einer beliebigen Stelle des Artikels einfügen.
+So ein Anker wird mit `[[neuer_anker]]` definiert. 
+**Bitte beachten: Der Ankertext darf keine Großbuchstaben und Leerzeichen enthalten!**
+Am Ausgangspunkt für den Querverweis im Text muss entsprechend eingefügt werden: `<<neuer_anker>>` oder mit eigenem Alternativtext: `<<neuer_anker,Flußpiraten>>`
+
+Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im gleichen Repository oder ev. sonst wo im Web liegt. Nehmen wir an, die Querverweise sind im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokument, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `Ein Anker`
 
 
-Es gilt zu unterscheiden, ob Anker und Querverweis innerhalb des gleichen Artikels oder zu einem weiteren Artikel verlinken sollen.
 
 
-### Codebeispiele
+### Codebeispiele hervorheben
 
 
 ### Textboxen
