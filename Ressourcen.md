@@ -1,3 +1,6 @@
+# Asciidoctor Dateien im Browserfenster darstellen
+Für Firefox und Chrome ist die Erweiterung „Asciidoctor.js Live Preview“ verfügbar, mit der es möglich ist, eine Vorschau zu generieren.
+
 # Dokumente erstellen
 ## Markup-Syntax
 Die Texte werden mit **Asciidoctor Markup Syntax** erstellt. 
@@ -51,7 +54,7 @@ Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt d
 Ist der Zielartikel nicht im selben Ordner, aber im selben Dateisystem, so muss, im Vergleich zum vorherigen Beispiel, nur die Pfadangabe ergänzt werden. Wobei die Pfadangabe immer relativ zum Anker in der Ausgangsdatei anzugeben ist: <br>
 `xref:/pfad/zur/datei/dokument-b.adoc#_modulpositionen[Angezeigter Text]`
 Angenommen, die Datei *dokument-a.adoc* liegt im Verzeichnis *Ordner-1*, das innerhalb des übergeordneten Verzeichnises *Home* liegt und die Datei *dokument-b.adoc* liegt im Verzeichnis *Ordner-2*, das ebenfalls innerhalb des übergeordneten Verzeichnises *Home* liegt, so lautet bei diesem Beispiel der Querverweis: `xref:../Ordner-2/dokument-b.adoc#_modulpositionen[Angezeigter Text]` <br>
-**Hinweis:** Die Angabe von `../` bezeichnet den Rücksprung auf das übergeordnete Verzeichnis.
+**Hinweis:** Die Angabe von `../` bezeichnet dabei den Rücksprung auf das übergeordnete Verzeichnis.
 
 
 
