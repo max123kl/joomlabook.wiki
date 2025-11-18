@@ -6,7 +6,7 @@ Die Texte werden mit **Asciidoctor Markup Syntax** erstellt.
 * [Dokumentation](https://docs.asciidoctor.org/asciidoc/latest/)
 
 ### Wichtig: 
-Die Zeilenumbrüche in den alten Texten waren "willkürlich" und durch die Übernahme aus dem Buch bedingt. Für die weitere Bearbeitung und der für später angestrebten Übersetzung sind sie aber hinderlich.
+Die Zeilenumbrüche in den alten Texten waren „willkürlich“ und durch die Übernahme aus dem Buch bedingt. Für die weitere Bearbeitung und der für später angestrebten Übersetzung sind sie aber hinderlich.
 **Deshalb sollte pro Zeile jetzt nur ein vollständiger Satz geschrieben werden.** 
 
 Gewünschter, manueller Zeilenumbruch ist mit ` + ` zu setzen. <br>
