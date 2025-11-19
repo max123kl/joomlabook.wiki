@@ -68,6 +68,9 @@ Angenommen, die Datei *dokument-a.adoc* liegt im Verzeichnis *Ordner-1*, das inn
 
 
 ## Tipps
+### Asciidoctor Dateien im Browserfenster darstellen
+Für Firefox und Chrome ist die Erweiterung „Asciidoctor.js Live Preview“ verfügbar, mit der es möglich ist, eine Vorschau zu generieren.
+
 
 
 # Screenshots und Grafiken
