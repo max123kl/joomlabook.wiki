@@ -1,4 +1,3 @@
-# Dokumente erstellen
 ## Markup-Syntax
 Die Texte werden mit **Asciidoctor Markup Syntax** erstellt. 
 * [Kurzübersicht zur AsciiDoc-Syntax](https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/)
@@ -46,7 +45,7 @@ Am Ausgangspunkt für den Querverweis im Text muss entsprechend eingefügt werde
 
 #### Verweis/Link zu einem zweiten Artikel
 Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im selben Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokumentaber im selben Ordner, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis: `xref:dokument-b.adoc#_modulpositionen[Angezeigter Text]`. 
-**Zu beachten ist**, dass hier der Eintrag „Angezeigter Text“ **zwingend erforderlich** ist.
+**Zu beachten ist**, dass hier der Eintrag „Angezeigter Text“ für den anzuzeigenden Text steht und **zwingend erforderlich** ist.
 
 Ist der Zielartikel nicht im selben Ordner, aber im selben Dateisystem, so muss, im Vergleich zum vorherigen Beispiel, nur die Pfadangabe ergänzt werden. Wobei die Pfadangabe immer relativ zum Anker in der Ausgangsdatei anzugeben ist: <br>
 `xref:/pfad/zur/datei/dokument-b.adoc#_modulpositionen[Angezeigter Text]`
