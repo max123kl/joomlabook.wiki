@@ -1,5 +1,5 @@
 # Was sich zu wissen lohnt
-### Inhaltsverzeichnis
+
 
 
 ## Verzeichnisstruktur (verkürzt)
@@ -29,5 +29,4 @@ joomlabook/
 ```
 
 
-
-### Inhaltsverzeichnis
+## 
